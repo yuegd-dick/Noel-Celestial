@@ -4,7 +4,7 @@
 
 [体验 V8.1](https://luminoel.pages.dev/) · [直达圣树](https://luminoel.pages.dev/#tree) · [玻璃实验室](https://luminoel.pages.dev/#lab) · [版本更新记录](CHANGELOG.md)
 
-<img src="tree.jpg" width="320" alt="极光下的金色粒子圣诞树与心愿卡片">
+<img src="celestial.png" width="100%" alt="极光与雪幕下的金色粒子圣诞树，四周悬浮着玻璃球">
 
 ## 本地运行
 
@@ -34,7 +34,7 @@ npm start
 
 构建后将 site 目录的内容作为静态站点根目录发布，保留 media 相对路径。建议通过 HTTP 测试，直接双击 HTML 可能触发本地文件访问限制。使用全新浏览器会话依次检查首页、#tree、#wish、#lab 和 #finale。完整预载后断开网络再点极光，确认已解码的乐段仍能启动。刷新页面会重新请求资源。
 
-本仓库保存 V8.1 的可构建源码和更新历史。离线原版、录音分轨、内部对话与托管账户资料由项目持有人另行保管。组件研究另见 [Glass Atlas](https://github.com/yuegd-dick/Noel-Glass-Atlas)。
+本仓库保存 V8.1 的可构建源码和更新历史。离线原版、录音分轨、内部对话与托管账户资料由项目持有人另行保管。
 
 ## 署名
 
