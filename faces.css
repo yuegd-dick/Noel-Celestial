@@ -1,0 +1,24 @@
+@font-face{font-family:'Pinyon Script';src:url(PinyonScript.woff2) format("woff2");font-display:swap}
+@font-face{font-family:NoelZhu;src:url(NoelZhu.woff2) format("woff2");font-display:swap}
+@font-face{font-family:NoelKai;src:url(NoelKai.woff2) format("woff2");font-display:swap}
+@font-face{font-family:NoelSong;src:url(NoelSong.woff2) format("woff2");font-display:swap}
+
+@font-face{font-family:MiSans;font-weight:300;src:url(MiSans300.woff2) format("woff2");font-display:swap}
+@font-face{font-family:MiSans;font-weight:400;src:url(MiSans400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:MiSans;font-weight:500;src:url(MiSans500.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Great Vibes";src:url(GreatVibes.woff2) format("woff2");font-display:swap}
+#memory .poem.script[lang=en] span{font:400 1.26em/1.6 "Great Vibes",MiSans,serif;letter-spacing:normal;overflow-wrap:anywhere}
+@font-face{font-family:"Monsieur La Doulaise";src:url(MonsieurLaDoulaise.woff2) format("woff2");font-display:swap}
+#memory .poem.script[lang=fr] span{font:400 1.47em/1.6 "Monsieur La Doulaise",MiSans,serif;letter-spacing:normal;overflow-wrap:anywhere}
+@font-face{font-family:"Yuji Syuku";src:url(YujiSyuku.woff2) format("woff2");font-display:swap}
+#memory .poem.script[lang=ja] span{font:400 0.94em/1.6 "Yuji Syuku",MiSans,serif;letter-spacing:normal;overflow-wrap:anywhere}
+@font-face{font-family:"Ballet";src:url(Ballet.woff2) format("woff2");font-display:swap}
+#memory .poem.script[lang=it] span{font:400 1.43em/1.6 "Ballet",MiSans,serif;letter-spacing:normal;overflow-wrap:anywhere}
+@font-face{font-family:"UnifrakturMaguntia";src:url(UnifrakturMaguntia.woff2) format("woff2");font-display:swap}
+#memory .poem.script[lang=de] span{font:400 1.08em/1.6 "UnifrakturMaguntia",MiSans,serif;letter-spacing:normal;overflow-wrap:anywhere}
+@font-face{font-family:"Mea Culpa";src:url(MeaCulpa.woff2) format("woff2");font-display:swap}
+#memory .poem.script[lang=es] span{font:400 1.35em/1.6 "Mea Culpa",MiSans,serif;letter-spacing:normal;overflow-wrap:anywhere}
+@font-face{font-family:"Nanum Brush Script";src:url(NanumBrushScript.woff2) format("woff2");font-display:swap}
+#memory .poem.script[lang=ko] span{font:400 1.23em/1.6 "Nanum Brush Script",MiSans,serif;letter-spacing:normal;overflow-wrap:anywhere}
+@font-face{font-family:"Fleur De Leah";src:url(FleurDeLeah.woff2) format("woff2");font-display:swap}
+#memory .poem.script[lang=pt] span{font:400 1.27em/1.6 "Fleur De Leah",MiSans,serif;letter-spacing:normal;overflow-wrap:anywhere}

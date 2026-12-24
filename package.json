@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "@ui-sdk/core": "^0.1.0-beta.13",
+    "@ui-sdk/react": "^0.1.0-beta.13",
+    "esbuild": "^0.25.12",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "tailwindcss": "^4.3.3"
+  },
+  "name": "noel-celestial",
+  "version": "8.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "start": "node preview.cjs"
+  }
+}
